@@ -1,0 +1,10 @@
+*.class
+bin/
+out/
+.env
+.env.*
+.DS_Store
+.vscode/
+docker-mysql-backup.json
+lost_items.csv
+found_items.csv
